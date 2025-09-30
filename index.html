@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamificación Educativa - 3 Aplicaciones</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container { max-width: 1200px; margin: 0 auto; }
+        h1 { 
+            text-align: center; 
+            color: white; 
+            font-size: 3rem; 
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .subtitle {
+            text-align: center;
+            color: rgba(255,255,255,0.9);
+            font-size: 1.2rem;
+            margin-bottom: 50px;
+        }
+        .apps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .app-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+        .app-card:hover { transform: translateY(-10px); }
+        .app-icon { font-size: 4rem; text-align: center; margin-bottom: 20px; }
+        .app-title { 
+            font-size: 1.8rem; 
+            font-weight: bold; 
+            color: #333; 
+            margin-bottom: 15px; 
+            text-align: center; 
+        }
+        .app-description { 
+            color: #666; 
+            line-height: 1.6; 
+            margin-bottom: 20px; 
+            text-align: center; 
+        }
+        .features { list-style: none; margin-bottom: 25px; }
+        .features li { 
+            padding: 8px 0; 
+            color: #555; 
+            font-size: 0.9rem; 
+        }
+        .features li:before { 
+            content: "✓ "; 
+            color: #10b981; 
+            font-weight: bold; 
+            margin-right: 8px; 
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            text-decoration: none;
+            transition: transform 0.2s;
+        }
+        .btn:hover { transform: scale(1.05); }
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 60px;
+            padding: 30px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Gamificación en la Educación</h1>
+        <p class="subtitle">3 Aplicaciones Interactivas para Transformar el Aprendizaje</p>
+        
+        <div class="apps-grid">
+            <div class="app-card">
+                <div class="app-icon">🎯</div>
+                <h2 class="app-title">EduQuest</h2>
+                <p class="app-description">Sistema de niveles y misiones educativas individuales</p>
+                <ul class="features">
+                    <li>4 materias: Matemáticas, Ciencias, Lenguaje, Historia</li>
+                    <li>12 misiones con contenido educativo real</li>
+                    <li>Sistema de XP y niveles progresivos</li>
+                    <li>Insignias temáticas por materia</li>
+                </ul>
+                <a href="eduquest.html" class="btn">▶ Iniciar EduQuest</a>
+            </div>
+
+            <div class="app-card">
+                <div class="app-icon">🛡️</div>
+                <h2 class="app-title">Guild System</h2>
+                <p class="app-description">Misiones colaborativas y trabajo en equipo</p>
+                <ul class="features">
+                    <li>4 gremios competitivos</li>
+                    <li>5 proyectos colaborativos reales</li>
+                    <li>Poderes especiales desbloqueables</li>
+                    <li>Vista docente y estudiante</li>
+                </ul>
+                <a href="guild-system.html" class="btn">▶ Iniciar Guild System</a>
+            </div>
+
+            <div class="app-card">
+                <div class="app-icon">🏆</div>
+                <h2 class="app-title">Achievement Hunter</h2>
+                <p class="app-description">Sistema de insignias y logros personales</p>
+                <ul class="features">
+                    <li>14 insignias coleccionables en 3 categorías</li>
+                    <li>42 desafíos educativos diferentes</li>
+                    <li>4 niveles de rareza</li>
+                    <li>Progreso visual detallado</li>
+                </ul>
+                <a href="achievement-hunter.html" class="btn">▶ Iniciar Achievement Hunter</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            <h3>📚 Para Docentes</h3>
+            <p>Proyecta en clase o comparte los links con tus estudiantes</p>
+            <p style="margin-top: 20px; font-size: 0.9rem; opacity: 0.8;">
+                ✨ 100% Gratuito • Sin Registro • Código Abierto
+            </p>
+        </div>
+    </div>
+</body>
+</html>
